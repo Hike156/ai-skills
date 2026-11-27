@@ -5,6 +5,9 @@
 A portable collection of coding/workflow skills and working-style
 preferences, maintained for reuse when bootstrapping new project
 environments (new repos, new coding-agent setups, new enterprise instances).
+Intended to eventually become a public GitHub repo, so **nothing here should
+reference a specific person, company, or proprietary project** — only
+generic, reusable practices.
 
 ## Structure
 
@@ -45,7 +48,9 @@ general-skills/
 ├── context-engineering/SKILL.md        (curate rules files/context for better agent output)
 ├── ci-cd-and-automation/SKILL.md       (quality-gate pipelines, deployment strategies, CI feedback loops)
 ├── documentation-and-adrs/SKILL.md     (architecture decision records, inline docs, changelogs)
-└── browser-testing-with-devtools/SKILL.md (live browser verification via DevTools MCP, untrusted-content rules)
+├── browser-testing-with-devtools/SKILL.md (live browser verification via DevTools MCP, untrusted-content rules)
+├── webapp-testing/SKILL.md             (scripted Playwright automation against a local dev server)
+└── discernment-nudge/SKILL.md          (after substantive advice, prompt the user to verify facts/assumptions)
 ```
 
 ## How to use this when starting a new project
