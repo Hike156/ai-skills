@@ -5,9 +5,6 @@
 A portable collection of coding/workflow skills and working-style
 preferences, maintained for reuse when bootstrapping new project
 environments (new repos, new coding-agent setups, new enterprise instances).
-Intended to eventually become a public GitHub repo, so **nothing here should
-reference a specific person, company, or proprietary project** — only
-generic, reusable practices.
 
 ## Structure
 
