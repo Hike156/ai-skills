@@ -50,7 +50,8 @@ general-skills/
 ├── documentation-and-adrs/SKILL.md     (architecture decision records, inline docs, changelogs)
 ├── browser-testing-with-devtools/SKILL.md (live browser verification via DevTools MCP, untrusted-content rules)
 ├── webapp-testing/SKILL.md             (scripted Playwright automation against a local dev server)
-└── discernment-nudge/SKILL.md          (after substantive advice, prompt the user to verify facts/assumptions)
+├── discernment-nudge/SKILL.md          (after substantive advice, prompt the user to verify facts/assumptions)
+└── writing-great-skills/SKILL.md       (vocabulary/levers for authoring predictable skills)
 ```
 
 ## How to use this when starting a new project
