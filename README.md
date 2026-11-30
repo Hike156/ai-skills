@@ -51,7 +51,13 @@ general-skills/
 ├── browser-testing-with-devtools/SKILL.md (live browser verification via DevTools MCP, untrusted-content rules)
 ├── webapp-testing/SKILL.md             (scripted Playwright automation against a local dev server)
 ├── discernment-nudge/SKILL.md          (after substantive advice, prompt the user to verify facts/assumptions)
-└── writing-great-skills/SKILL.md       (vocabulary/levers for authoring predictable skills)
+├── writing-great-skills/SKILL.md       (vocabulary/levers for authoring predictable skills)
+├── debugging-and-error-recovery/SKILL.md (error-type triage trees, safe fallbacks, untrusted error output)
+├── idea-refine/SKILL.md                (divergent/convergent thinking to sharpen a raw idea)
+├── interview-me/SKILL.md               (one-question-at-a-time interview to extract real intent)
+├── skill-library-maintenance/SKILL.md  (auditing/bulk-fixing/sanitizing a skill library)
+├── audit-external-skill-sources/SKILL.md (vet external skills before porting: complementarity + portability)
+└── resolving-merge-conflicts/SKILL.md  (resolve an in-progress git merge/rebase conflict)
 ```
 
 ## How to use this when starting a new project
